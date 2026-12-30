@@ -5,4 +5,4 @@
 custom_social: # can be any name here other than the ones already defined in the jekyll-socials plugin
   logo: https://s4.bcbits.com/vite/corp-pages/client/v1/en/assets/bandcamp-button-square-white-512-BrWScT-0.png # can be png, svg, jpg
   title: Bandcamp
-  url: alemio.bandcamp.com
+  url: https://alemio.bandcamp.com/
