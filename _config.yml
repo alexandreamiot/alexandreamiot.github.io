@@ -15,7 +15,7 @@ footer_text: >
   
 keywords: Alexandre Amiot, Batterie, Drums, Batteur, Drummeur, Jazz, Composition, Portfolio, Montréal, Montreal, Quebec, MTL, Drums lessons, Cours de batterie # add your own keywords or leave empty
 lang: en, fr # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: AlexMio.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://alexandreamiot.github.io # the base hostname & protocol for your site
