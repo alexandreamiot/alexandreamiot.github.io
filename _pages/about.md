@@ -1,8 +1,8 @@
 ---
-layout: about
-title: about
-permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+layout: Bio
+title: Bio
+permalink: /bio
+subtitle: <a href='#'></a>. 
 
 profile:
   align: right
