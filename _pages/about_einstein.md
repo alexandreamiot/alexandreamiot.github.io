@@ -1,5 +1,6 @@
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Alexandre Amiot est un batteur et compositeur québecois actif dans la rgion de Montréal et alentours. Son parcous a la batterie debuta a 12 ans sur la batterie de son grand pere. Intéressé par plusieurs styles musicaux, il consacre la majorité de son temps au jazz et rock, avec une sensibilité pour la musique experimentale. 
 
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Il est actuellement batteur dans les formations suivantes: [Tentative](https://www.instagram.com/t3ntative/), [Big, Long & The Cheese](https://www.instagram.com/biglongband/), [Chimera Orchestra](https://www.instagram.com/chimeraorchestra/) et [MxM](https://www.instagram.com/_mxm_music_/).
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Présentement aux études a luniversité de Montreal, il enseigne la batterie en cours privés. 
+
