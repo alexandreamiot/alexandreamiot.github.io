@@ -8,13 +8,11 @@ middle_name:
 last_name: Amiot
 contact_note: >
   AlexandreAmiot4 (@) gmail (.) com (no spaces)
-  You can even add a little note about which of these is the best way to reach you.
+  
 description: >
   Site du batteur et compositeur Alexandre Amiot.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+  
 keywords: Alexandre Amiot, Batterie, Drums, Batteur, Drummeur, Jazz, Composition, Portfolio, Montréal, Montreal, Quebec, MTL, Drums lessons, Cours de batterie # add your own keywords or leave empty
 lang: en, fr # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
